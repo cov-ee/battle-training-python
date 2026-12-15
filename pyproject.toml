@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "battle-training-python"
+version = "0.1.0"
+description = "Read-only Python client and CLI for the public battle.training API"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+battle-training = "battle_training.cli:main"
+
+[tool.setuptools]
+packages = ["battle_training"]
