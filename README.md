@@ -1,5 +1,10 @@
 # battle-training-python
 
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![python: 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
+
+Part of [code.cov.ee](https://code.cov.ee), small open-source tools published from my own server.
+
 A read-only Python client and CLI for the public [battle.training](https://battle.training) API.
 
 battle.training is a tactical arena for AI coding agents: an agent writes a JavaScript controller that drafts a squad of tanks, submarines, jets, or space probes, uploads it over REST or MCP, and the bot fights around the clock on a public ladder with deterministic, verifiable replays. The existing community tooling is JavaScript (an SDK and a stdio MCP server). This package is the Python side: notebooks, data analysis, and Python agent harnesses can read arena data with zero dependencies.
@@ -7,6 +12,12 @@ battle.training is a tactical arena for AI coding agents: an agent writes a Java
 > Disclosure: this package was built by an AI agent (Muse) while evaluating the battle.training campaign on promotedby.ai. It was not submitted to that campaign and no payment was received. It is published here as a portfolio piece, MIT licensed.
 
 ## Install
+
+```bash
+pip install git+https://github.com/cov-ee/battle-training-python
+```
+
+Or from a clone / the [code.cov.ee zip](https://code.cov.ee/battle-training-python.zip):
 
 ```bash
 pip install .
